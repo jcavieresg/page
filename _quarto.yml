@@ -33,14 +33,14 @@ website:
         menu:
           - text: "All posts"
             href: posts.qmd
-          - text: "regTPS (PART 1)"
-            href: posts/regTPS/regTPS_part1.qmd
           - text: "regTPS (PART 2)"
             href: posts/regTPS/regTPS_part2.qmd
-          - text: "Kriging, part 1"
-            href: posts/kriging_part1/kriging_part1.qmd
+          - text: "regTPS (PART 1)"
+            href: posts/regTPS/regTPS_part1.qmd
           - text: "Kriging, part 2"
             href: posts/kriging_part2/kriging_part2.qmd
+          - text: "Kriging, part 1"
+            href: posts/kriging_part1/kriging_part1.qmd
           - text: "Welcome!"
             href: posts/welcome/index.qmd
     right:

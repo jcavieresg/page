@@ -1,12 +1,14 @@
 ---
 title: "Blog Posts"
 listing:
-  contents: 
-    - posts/kriging_part1
-    - posts/kriging_part2
-    - posts/welcome
+  contents:
+    - posts/regTPS/regTPS_part2.qmd
+    - posts/regTPS/regTPS_part1.qmd
+    - posts/kriging_part2/kriging_part2.qmd
+    - posts/kriging_part1/kriging_part1.qmd
+    - posts/welcome/index.qmd
   type: default
-  sort: "date desc"
+  sort: false
   categories: true
   fields: [title, date, description]
 ---
