@@ -152,7 +152,7 @@ main.content {
 /* Increase the main content width */
 @media (min-width: 992px) {
   #quarto-content {
-    max-width: 1400px;
+    max-width: 1600px;
     margin-left: auto;
     margin-right: auto;
   }
